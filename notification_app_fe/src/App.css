@@ -1,16 +1,61 @@
 body {
-  font-family: Arial;
-  background: #f4f4f4;
+  margin: 0;
+  padding: 0;
+  background: #f4f6f8;
+  font-family: Arial, sans-serif;
 }
 
-.container {
-  padding: 20px;
+.title {
+  text-align: center;
+  margin-top: 30px !important;
+  margin-bottom: 30px !important;
+  color: #1976d2;
+  font-weight: bold !important;
+}
+
+.topBar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+}
+
+.selectBox {
+  min-width: 180px;
+  background: white;
 }
 
 .card {
-  background: white;
-  padding: 15px;
-  margin-bottom: 15px;
-  border-radius: 10px;
-  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+  margin-bottom: 20px;
+  border-radius: 15px !important;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1) !important;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.02);
+}
+
+.type {
+  color: #1976d2;
+  font-weight: bold !important;
+  margin-bottom: 10px !important;
+}
+
+.message {
+  font-size: 18px;
+  margin-bottom: 10px !important;
+}
+
+.time {
+  color: gray;
+}
+
+.noData {
+  text-align: center;
+  margin-top: 40px !important;
+  font-size: 22px !important;
+  color: red;
 }
